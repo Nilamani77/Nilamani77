@@ -12,19 +12,6 @@
 
 <img src="assets/stack.svg?v=2" alt="Technology stack and build workflow" width="100%" />
 
-## GitHub ID Dashboard
-
-<img src="assets/id-dashboard.svg?v=2" alt="Auto-refreshed GitHub public metrics dashboard" width="100%" />
-
-
-## Featured Projects
-
-| Project | Focus | Stack |
-|---|---|---|
-| [AgriConnect](https://github.com/Nilamani77/Agrreconnect_web) | Farmer-to-consumer e-commerce and product management | Python · Flask · HTML/CSS · JavaScript · MySQL |
-| [Society-Pro](https://github.com/Nilamani77) | Residential society management, authentication and administration | Python · Flask · HTML/CSS · JavaScript · MySQL |
-| [HealthSence AI](https://github.com/Nilamani77) | Machine-learning health risk prediction | Python · Scikit-learn · Flask · MySQL |
-
 ## Connect
 
 <img src="assets/connect.svg?v=1" alt="Connect section with pointing character" width="100%" />
